@@ -210,7 +210,7 @@ See the project action plan for roles. Contributions are recorded using CRediT r
 - Original classification code: Alexis Carey
 - Revisions and validation code: Calvin Tribby
 - Documentation: Jenny Ozga, Alexis Carey, Calvin Tribby
-- Web application: Jay Yang
+- Web application: Jay Yang, Marta Jankowska
 
 ## Contributing
 
